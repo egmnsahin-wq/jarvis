@@ -11,6 +11,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import com.jarvis.assistant.call.DailyCallScheduler
 import com.jarvis.assistant.data.JarvisViewModel
 import com.jarvis.assistant.data.PreferencesManager
 import com.jarvis.assistant.service.RemoteCommandServerService
@@ -43,6 +44,8 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         requestMissingPermissions()
         ensureRemoteServerRunningIfEnabled()
+        // Günlük arama alarmları: uygulama açılınca yeniden kurulur (süreç öldüyse de çalışsın)
+        DailyCallScheduler.scheduleAll(this)
 
         setContent {
             JarvisAssistantTheme {

@@ -25,6 +25,11 @@
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <!-- "Jarvis seni arasın": gelen arama ekranı, titreşim, açılışta alarmları geri kurma -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
     <!-- Location for weather-by-location (optional, falls back to manual city); also needed
          to read the connected Wi-Fi network name for "eve varınca hatırlat" -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
@@ -160,6 +165,30 @@
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
         </service>
+
+        <!-- Jarvis seni arasın: iPhone tarzı gelen arama ekranı -->
+        <activity
+            android:name=".call.IncomingCallActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:theme="@style/Theme.JarvisAssistant" />
+
+        <receiver
+            android:name=".call.DailyCallReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".call.DailyCallBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
 
         <receiver
             android:name=".receiver.ReminderReceiver"

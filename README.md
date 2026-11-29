@@ -124,3 +124,20 @@ Not: telefondaki "bilgisayar komutları" önceden olmayan `jarvis_pc_agent.py` d
 - **Video biriktir ve gönder:** YouTube/Instagram/TikTok'ta Paylaş > "Jarvis'e kaydet" bağlantıyı listeye ekler (uygulamadan çıkmadan). "Kaydettiğim videoları Ali'ye gönder" bekleyenleri tek WhatsApp mesajında yollar (en fazla 15, gerisi sıradaki gönderime kalır). "Kaç video biriktirdim", "video listesini temizle" de çalışır.
 - **Harcama defteri:** "Markette 250 lira harcadım" kaydeder, "bu hafta ne kadar harcadım" kategorilere göre özet verir. Veriler yalnızca cihazda durur.
 - **Masa modu:** ana ekrandaki anahtar; tam ekran büyük saat, pil/bağlantı bilgisi, ekran açık kalır, orba dokununca Jarvis dinler, saate dokununca çıkılır.
+
+## Jarvis Seni Arasın (v30)
+
+Ayarlar > "Jarvis Seni Arasın" bölümünden açılır. Seçtiğin saatlerde telefon iPhone tarzı bir
+"gelen arama" ekranıyla çalar (kilit ekranında da açılır).
+
+- **Kabul Et:** Jarvis seçtiğin konuları (hava durumu, takvim, yapılacaklar ve hatırlatıcılar, haberler,
+  dolar/euro, pil) doğal bir konuşmayla anlatır, sonra seni dinler ve söylediklerine cevap verir
+  (uygulamadaki tüm sesli komutlar çalışır).
+- Konuşmayı bitirmek için "tamam", "sağ ol", "görüşürüz", "hayır" gibi bir şey söylediğinde Jarvis
+  "Kapatıyorum, başka söylemek istediğin bir şey var mı?" diye sorar. "Hayır" ya da sessizlik olursa kapatır,
+  başka bir şey söylersen devam eder. Kırmızı Kapat düğmesi hemen kapatır.
+- **Reddet:** aramayı kapatır. **Anımsat:** 10 dakika sonra tekrar arar. **Mesaj:** özeti bildirim olarak gönderir.
+- Kimse açmazsa 40 saniye sonra "Cevapsız arama" bildirimi bırakır.
+- Gerçek bir şebeke araması değildir, uygulamanın kendi ekranıdır; bu yüzden tamamen ücretsizdir.
+- İlk kullanımda Ayarlar'daki üç izin satırını (diğer uygulamaların üzerinde göster, tam ekran bildirim,
+  tam zamanında alarm) açman gerekir. "Şimdi test et" düğmesiyle denenebilir.

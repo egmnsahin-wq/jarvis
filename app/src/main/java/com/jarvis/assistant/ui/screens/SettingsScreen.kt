@@ -586,6 +586,8 @@ fun SettingsScreen(onBack: () -> Unit) {
             Text("Erişilebilirlik Ayarlarını Aç", color = androidx.compose.ui.graphics.Color.Black)
         }
 
+        DailyCallSettingsSection()
+
         Text(
             text = "Özel Senaryolar",
             style = MaterialTheme.typography.titleMedium,
